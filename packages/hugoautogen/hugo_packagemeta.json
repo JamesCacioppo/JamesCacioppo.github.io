@@ -1,9 +1,8 @@
 {
-  "sum": "b811b070f8fcdb60",
+  "sum": "bf22cd77c250dbd5",
   "dependencySources": {
     "dependencies": {
-      "@fortawesome/fontawesome-free": "github.com/docsy/docsy/theme",
-      "bootstrap": "github.com/docsy/docsy/theme"
+      "@fortawesome/fontawesome-free": "github.com/docsy/docsy/theme"
     },
     "devDependencies": {}
   }
