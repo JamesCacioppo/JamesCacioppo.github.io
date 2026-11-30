@@ -105,6 +105,9 @@ Use versions supported together by Docsy.
 Run `npm run hugo -- mod npm pack` again after editing root npm dependencies or
 overrides; Hugo checks that the generated workspace matches them.
 
+The root `package.json` pins Bootstrap until Docsy adopts that version. Update
+that pin and regenerate the workspace when changing Bootstrap.
+
 The `adm-zip` override selects the patched 0.6.1 release for Hugo's binary
 installer. Remove it once `hugo-extended` allows a patched release itself.
 
