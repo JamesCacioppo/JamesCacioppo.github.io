@@ -46,7 +46,7 @@ when updating dependencies, following the README.
 ## Commands and validation
 
 Use the versions declared in `.nvmrc`, `go.mod`, and `package.json`. Run Hugo
-through npm so the pinned local Hugo Extended and Sass binaries are available.
+through npm so the pinned local Hugo and Sass binaries are available.
 
 ```sh
 npm ci                      # Install locked dependencies when needed
