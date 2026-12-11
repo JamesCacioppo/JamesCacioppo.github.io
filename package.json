@@ -19,7 +19,7 @@
     "test": "npm run build && npm run check:links"
   },
   "devDependencies": {
-    "hugo-extended": "0.170.1",
+    "hugo-extended": "0.171.2",
     "parse5": "8.1.1",
     "sass-embedded": "1.108.2"
   },
